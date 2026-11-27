@@ -1,19 +1,19 @@
 {
-    "version": "0.1.21",
+    "version": "0.1.22",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Windows_x86_64.tar.gz",
+            "url": "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Windows_x86_64.tar.gz",
             "bin": [
                 "logviewer.exe"
             ],
-            "hash": "e9ccc848f24d85d420d55f2a95b62d3d25a9e78dcd2ad90aba9e759c792ab9df"
+            "hash": "7090d56e4312b23acc38e270a6c5330d2ba7664890e77a647f176ccc244d9690"
         },
         "arm64": {
-            "url": "https://github.com/estran-studio/logviewer/releases/download/v0.1.21/logviewer_Windows_arm64.tar.gz",
+            "url": "https://github.com/estran-studio/logviewer/releases/download/v0.1.22/logviewer_Windows_arm64.tar.gz",
             "bin": [
                 "logviewer.exe"
             ],
-            "hash": "67a05d45e7bc2583bcc1fc2bade8dd9df195bf6c882da45da694fd425b683937"
+            "hash": "be2adb60debbdcec7b0bfadc70508bfb17af5243f5b1522c94088e3e9c45f2d6"
         }
     },
     "homepage": "https://github.com/estran-studio/logviewer",
